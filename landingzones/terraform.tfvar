@@ -1,0 +1,29 @@
+#################################
+#Variable values
+################################
+
+location = "eastus"
+resource_group_name = "rg-landingzone-demo"
+vnet_name = "vnet-landingzone-demo"
+address_space = "10.0.0.0/16"
+subnets = [
+    {
+    name = "application"
+    cidr = "10.0.1.0/24"
+    az   = "us-east-1a"
+    },
+    {
+    name = "applicationgw"
+    cidr = "10.0.2.0/24"
+    az   = "us-east-1a"
+    },
+    {
+    name = "database"
+    cidr = "10.0.3.0/24"
+    az   = "us_east_1a"
+}
+]
+vm_admin_username = "azureuser"
+vm_admin_password = "Password123456"
+
+
